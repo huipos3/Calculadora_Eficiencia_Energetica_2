@@ -49,8 +49,17 @@ def end(size, lights, device):
 
 
 #! criando a rota url
-@app.route("/form")
+@app.route("/form", methods=["GET", "POST"])
 def form():
+    if request.method == "POST":
+        name = request.form["name"]
+        email = request.form["email"]
+        address = request.form["address"]
+        date = request.form["date"]
+
+        return render_template(
+            "form_result.html", name=name, email=email, address=address, date=date
+        )
     return render_template("form.html")
 
 # * exibir o formulário e rota nova ao final

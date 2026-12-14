@@ -21,7 +21,8 @@
     {% block content %}
 
 	
-      {# <form action="{{ url_for('submit_form') }}" method="POST" class="form"> #}
+      <form action="{{ url_for('form') }}" method="POST" class="form">
+
       <div class="user">
         <ul class="user-info">
             <li class="user-info__item">
@@ -30,9 +31,10 @@
                 <input type="text" name="name" id="name" placeholder="Digite seu nome completo" required>
             </li>
             
-			<li class="user-info__item">
+			      <li class="user-info__item">
                 <!-- #Tarefa 5. Crie um campo de entrada para o email do usuário -->
-
+                <label for="email">Seu email: </label>
+                <input type="email" name="email" id="email" placeholder="Digite seu email" required>
 				
 				
                 

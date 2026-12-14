@@ -21,11 +21,20 @@
 	<main>
 		<section class="result">
 
-			<!-- Completar aqui -->
 			<h2>Dados recebidos</h2>
+
 			<p><strong>Nome:</strong> {{ name }}</p>
-		
-			<p>Obrigado por enviar suas informações. Se quiser enviar outro formulário, <a href="{{ url_for('form') }}">clique aqui</a>.</p>
+
+			<p><strong>Email:</strong> {{ email }}</p>
+
+			<p><strong>Endereço:</strong> {{ address }}</p>
+
+			<p><strong>Data:</strong> {{ date }}</p>
+
+            <p>
+    			Obrigado por enviar suas informações!
+    			<a href="{{ url_for('form') }}">Enviar outro formulário</a>.
+            </p>
 		</section>
 	</main>
 	<footer>
